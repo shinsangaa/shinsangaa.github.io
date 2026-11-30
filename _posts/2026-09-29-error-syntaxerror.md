@@ -7,16 +7,19 @@ tags: ["Python"]
 toc: true
 ---
 
-> 네이버 블로그에서 옮긴 글입니다. 원문 링크는 검수 후 추가하세요.
+# SyntaxError 발생 경우
 
-# 입력값을 int나 float로 바꾸지 않고 숫자와 연산한 경우
+## 입력값을 int나 float로 바꾸지 않고 숫자와 연산한 경우
 
-input() 은 기본적으로 문자열로 받는다.
+- input() 은 기본적으로 문자열로 받는다.
 
-in = input(‘입력 : ’)
+```python
+in = input('입력 : ')
 a = in + 10
 print(a)
+```
 
+```python
 in = int(input(‘입력 : ’)) # 입력값을 정수로 변경
-
+```
 ​
