@@ -36,6 +36,7 @@ Python, 데이터 분석, 머신러닝, 딥러닝, LLM 실습을 날짜별·주�
 | `study-notes` | 수업 메모 |
 | `error-notes` | 오류 노트 |
 | `reading` | 뉴스 · 읽을거리 |
+| `python-library` | 파이썬 라이브러리 |
 
 ## 새 글 쓰기
 

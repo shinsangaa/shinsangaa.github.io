@@ -42,6 +42,10 @@ author_profile: true
 
 ### 기타 기록
 
+{% assign cat = site.categories["python-library"] | sort: "date" %}
+<h3 id="python-library">파이썬 라이브러리</h3>
+<ul class="topic-list">{% for p in cat %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul>
+
 {% assign cat = site.categories["study-notes"] | sort: "date" %}
 <h3 id="study-notes">수업 메모 · 참고 키워드</h3>
 <ul class="topic-list">{% for p in cat %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul>
