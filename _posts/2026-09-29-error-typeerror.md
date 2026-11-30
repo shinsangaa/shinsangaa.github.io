@@ -7,8 +7,7 @@ tags: ["Python"]
 toc: true
 ---
 
-> 네이버 블로그에서 옮긴 글입니다. 원문 링크는 검수 후 추가하세요.
+# TypeError 발생 경우
 
-문자와 숫자 +, -, / 할 때
+## 문자와 숫자 +, -, / 할 때 => TypeError 발생
 
-TypeError 발생
