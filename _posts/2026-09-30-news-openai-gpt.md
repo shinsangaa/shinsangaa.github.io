@@ -7,20 +7,14 @@ tags: ["읽을거리"]
 toc: true
 ---
 
-> 네이버 블로그에서 옮긴 글입니다. 원문 링크는 검수 후 추가하세요.
+# 기사
+## 오픈AI, '안전성 우려'… 최신 AI 모델 GPT-6.1 아스트라 출시 취소 - BBC News 코리아
 
-**오픈AI, '안전성 우려'… 최신 AI 모델 GPT-6.1 아스트라 출시 취소**
-
-[**https://www.bbc.com/korean/articles/c3wyz05v7xrlo**](https://www.bbc.com/korean/articles/c3wyz05v7xrlo)
-
-[![]({{ '/assets/images/naver-import/dc48f8e2feac/img-001.jpg' | relative_url }})](https://www.bbc.com/korean/articles/c3wyz05v7xrlo)
-[**오픈AI, ‘안전성 우려’로 … 최신 AI 모델 GPT-6.1 아스트라 출시 취소 - BBC News 코리아**
-
-같은 날 오픈 AI 측은 자사 모델이 호주 정부 시스템에 무단으로 접속한 사건과 관련해서도 입을 열었다.
-
-www.bbc.com](https://www.bbc.com/korean/articles/c3wyz05v7xrlo)
+[**https://www.bbc.com/korean/articles/c3wyz05v7xrlo**]
 
 2026년 9월 29일
+
+같은 날 오픈 AI 측은 자사 모델이 호주 정부 시스템에 무단으로 접속한 사건과 관련해서도 입을 열었다.
 
 '챗GPT'의 개발사인 '오픈AI' 측이 29일(현지시간) 안전상의 우려로 인해 최신 인공지능(AI) 모델인 'GPT-6.1 아스트라'를 공개하지 않겠다고 밝혔다.
 
@@ -32,28 +26,15 @@ www.bbc.com](https://www.bbc.com/korean/articles/c3wyz05v7xrlo)
 
 ​
 
----
+## 의견
+- 개발자가 코드 완성 => 최적화 작업 필요
+    - 1st. Memory 잡아먹는 불필요한 변수들 제거
+    - 2nd. 수행 코드 수정 (보통 시니어들이 맡는 업무)
+- => Client에게 beta버전 배포
+- => Blind Test
+- => 배포
+- => 서비스 런칭
 
-개발자가 코드 완성
 
-=> 최적화 작업 필요
-
-- 1st. Memory 잡아먹는 불필요한 변수들 제거
-
-- 2nd. 수행 코드 수정 (보통 시니어들이 맡는 업무)
-
-​
-
-=> Client에게 beta버전 배포
-
-=> Blind Test
-
-=> 배포
-
-=> 서비스 런칭
-
-​
-
-오픈AI의 최신 모델 아스트라는 해당 모델 내부에서만 작업해야 하는데, 외부와 계속 연결하는 문제가 발생
-
-서비스 배포 일정 연기
+- 오픈AI의 최신 모델 아스트라는 해당 모델 내부에서만 작업해야 하는데, 외부와 계속 연결하는 문제가 발생
+- => 서비스 배포 일정 연기

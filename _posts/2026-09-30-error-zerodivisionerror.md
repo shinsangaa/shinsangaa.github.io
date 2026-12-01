@@ -7,10 +7,11 @@ tags: ["Python"]
 toc: true
 ---
 
-> 네이버 블로그에서 옮긴 글입니다. 원문 링크는 검수 후 추가하세요.
+## ZeroDivisionError 발생하는 경우
+### 0으로 나눌 경우 ZeroDivisionError 발생
 
-예시1
-
+```python
 student_gpa = sum(student_score_list) / len(student_score_list)
+```
 
-0으로 나눌 경우 ZeroDivisionError 발생
+
