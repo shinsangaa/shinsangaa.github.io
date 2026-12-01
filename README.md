@@ -32,11 +32,13 @@ Python, 데이터 분석, 머신러닝, 딥러닝, LLM 실습을 날짜별·주�
 | `deep-learning` | 딥러닝 |
 | `llm-service` | LLM 서비스 · 멀티 에이전트 |
 | `data-engineering` | DB · 빅데이터 |
+| `local-llm` | 로컬 LLM · 온프레미스 |
 | `projects` | 프로젝트 |
 | `study-notes` | 수업 메모 |
 | `error-notes` | 오류 노트 |
-| `reading` | 뉴스 · 읽을거리 |
 | `python-library` | 파이썬 라이브러리 |
+| `reading` | 뉴스 · 읽을거리 |
+
 
 ## 새 글 쓰기
 
