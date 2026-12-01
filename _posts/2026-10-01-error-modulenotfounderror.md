@@ -7,9 +7,10 @@ tags: ["Python"]
 toc: true
 ---
 
-> 네이버 블로그에서 옮긴 글입니다. 원문 링크는 검수 후 추가하세요.
+# ModuleNotFoundError 발생 경우
 
+```python
 daeshin_day.to_excel('daeshin_day_analyzed.xlsx')
 ModuleNotFoundError: No module named 'openpyxl'
-
+```
 ​
