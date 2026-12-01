@@ -34,10 +34,6 @@ author_profile: true
 <h2 id="data-engineering">DB · 빅데이터</h2>
 <ul class="topic-list">{% for p in cat %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <small>{{ p.date | date: "%Y.%m.%d" }}</small></li>{% endfor %}</ul>
 
-{% assign cat = site.categories["local-llm"] | sort: "date" %}
-<h2 id="local-llm">로컬 LLM · 온프레미스</h2>
-<ul class="topic-list">{% for p in cat %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <small>{{ p.date | date: "%Y.%m.%d" }}</small></li>{% endfor %}</ul>
-
 {% assign cat = site.categories["projects"] | sort: "date" %}
 <h2 id="projects">프로젝트 · 실습 기획</h2>
 <ul class="topic-list">{% for p in cat %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <small>{{ p.date | date: "%Y.%m.%d" }}</small></li>{% endfor %}</ul>
