@@ -56,6 +56,7 @@ print(f'신문을 배달해야 하는 세대 : {delivery}')
 
 ### 해결
 - 이중 for문 사용하지 않고 not in 연산자 사용
+
 ```python
 # for문 부분 수정
 delivery = []
