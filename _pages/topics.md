@@ -38,6 +38,10 @@ author_profile: true
 <h2 id="projects">프로젝트 · 실습 기획</h2>
 <ul class="topic-list">{% for p in cat %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <small>{{ p.date | date: "%Y.%m.%d" }}</small></li>{% endfor %}</ul>
 
+{% assign cat = site.categories["aice-associate"] | sort: "date" %}
+<h2 id="aice-associate">AICE Associate</h2>
+<ul class="topic-list">{% for p in cat %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <small>{{ p.date | date: "%Y.%m.%d" }}</small></li>{% endfor %}</ul>
+
 ---
 
 ### 기타 기록
