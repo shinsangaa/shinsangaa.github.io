@@ -42,6 +42,10 @@ author_profile: true
 <h2 id="aice-associate">AICE Associate</h2>
 <ul class="topic-list">{% for p in cat %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <small>{{ p.date | date: "%Y.%m.%d" }}</small></li>{% endfor %}</ul>
 
+{% assign cat = site.categories["intel-ai"] | sort: "date" %}
+<h2 id="intel-ai">인텔 AI for X 실무 프로젝트</h2>
+<ul class="topic-list">{% for p in cat %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <small>{{ p.date | date: "%Y.%m.%d" }}</small></li>{% endfor %}</ul>
+
 ---
 
 ### 기타 기록
