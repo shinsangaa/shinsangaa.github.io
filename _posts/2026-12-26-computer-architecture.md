@@ -49,7 +49,7 @@ a = b + c;
 
 CPU는 컴파일 과정을 거쳐 생성된 기계어 명령어를 실행한다.
 
-![소스 코드 변환 과정](/images/2026-12-26/compilation-process.jpeg)
+![소스 코드 변환 과정](/images/2026-12-26/build-process.jpeg)
 
 *2023년 4월 26일 마이크로프로세서 수업 필기*
 
