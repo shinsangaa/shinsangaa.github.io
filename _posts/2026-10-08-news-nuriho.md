@@ -11,7 +11,7 @@ toc: true
 
 - 2026년 10월 8일
 
-https://www.hani.co.kr/arti/science/science_general/1281271.html
+<https://www.hani.co.kr/arti/science/science_general/1281271.html>
 
 [![]({{ '/assets/images/naver-import/ee73682787d2/img-001.jpg' | relative_url }})](https://www.hani.co.kr/arti/science/science_general/1281271.html)
 
