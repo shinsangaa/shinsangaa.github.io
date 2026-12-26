@@ -1,32 +1,23 @@
 ---
 layout: single
-title: "260930 '국대 AI' 이어 '모두의 AI'까지 물음표...시간도"
+title: "'국대 AI' 이어 '모두의 AI'까지 물음표...시간도"
 date: "2026-10-02 15:00:00 +0900"
 categories: [reading]
 tags: ["읽을거리"]
 toc: true
 ---
 
-> 네이버 블로그에서 옮긴 글입니다. 원문 링크는 검수 후 추가하세요.
-
 **'국대 AI' 이어 '모두의 AI'까지 물음표...시간도 돈도 버린 정부 주도 AI 사업 실효성 논란**
-
-**​**
 
 조선일보 2026.09.30.
 
-​
-
-​
-
 <https://www.chosun.com/economy/tech_it/2026/09/30/QVMNMQKHIFFDZCXNTUGJPDHFNE/>
 
-[![]({{ '/assets/images/naver-import/7339253334c2/img-001.jpg' | relative_url }})](https://www.chosun.com/economy/tech_it/2026/09/30/QVMNMQKHIFFDZCXNTUGJPDHFNE/)
+[![]({{ '/assets/images/naver-import/7339253334c2/img-001.jpg' | relative_url }})]
 [**‘국대 AI’ 이어 ‘모두의 AI’까지 물음표...시간도 돈도 버린 정부 주도 AI 사업 실효성 논란**
 
 정부가 주도하는 국가대표 AI 및 모두의 AI 사업이 실효성 논란에 직면했습니다. 급변하는 기술 트렌드를 따라가지 못하는 평가 방식과 불투명한 수요 예측으로 인해 막대한 예산 투입 대비 성과가 불분명하다는 업계의 비판이 잇따르고 있습니다.
 
-www.chosun.com](https://www.chosun.com/economy/tech_it/2026/09/30/QVMNMQKHIFFDZCXNTUGJPDHFNE/)
 
 2000억원 투입된 국대AI 3차 평가 불투명
 
@@ -49,7 +40,3 @@ AI 업계 관계자는 “정부가 AI 사업 분야를 정해서 기업을 상�
 ​
 
 정부가 급하게 계획을 수정한 것은 현재 국대AI 사업으로는 미·중과의 격차를 좁히기에 한계가 있다고 판단했기 때문이다. 배경훈 부총리도 지난달 27일 제2차 과학기술·인공지능 미래전략회의에서 국대AI에 대해 “1년 반 전 수립된 평가나 경쟁 방식이 3~6개월 단위로 급변하는 AI 트렌드에 여전히 유효한지 근본적인 고민이 필요한 시점”이라며 “정부 투자 집중 방식과 평가 제도의 보완을 검토하겠다”고 말했다.
-
-​
-
-​
