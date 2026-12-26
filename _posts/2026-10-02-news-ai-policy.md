@@ -14,7 +14,7 @@ toc: true
 <https://www.chosun.com/economy/tech_it/2026/09/30/QVMNMQKHIFFDZCXNTUGJPDHFNE/>
 
 [![]({{ '/assets/images/naver-import/7339253334c2/img-001.jpg' | relative_url }})]
-[**‘국대 AI’ 이어 ‘모두의 AI’까지 물음표...시간도 돈도 버린 정부 주도 AI 사업 실효성 논란**
+**‘국대 AI’ 이어 ‘모두의 AI’까지 물음표...시간도 돈도 버린 정부 주도 AI 사업 실효성 논란**
 
 정부가 주도하는 국가대표 AI 및 모두의 AI 사업이 실효성 논란에 직면했습니다. 급변하는 기술 트렌드를 따라가지 못하는 평가 방식과 불투명한 수요 예측으로 인해 막대한 예산 투입 대비 성과가 불분명하다는 업계의 비판이 잇따르고 있습니다.
 
